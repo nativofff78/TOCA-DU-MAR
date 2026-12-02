@@ -1,0 +1,485 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f7f5ef;
+    color: #092b46;
+}
+
+
+/* CABEÇALHO */
+
+.cabecalho {
+    width: 100%;
+    min-height: 90px;
+    background: #061f3b;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 5%;
+    gap: 25px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    font-size: 45px;
+}
+
+.logo h1 {
+    color: white;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.logo p {
+    color: #f5b51b;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #f5b51b;
+}
+
+.botao-whatsapp {
+    background: #08b83d;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/* INÍCIO */
+
+.inicio {
+    min-height: 550px;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 15, 35, 0.9),
+            rgba(0, 15, 35, 0.2)
+        ),
+        url("https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=1800")
+        center/cover no-repeat;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 7%;
+    color: white;
+}
+
+.conteudo-inicio {
+    max-width: 650px;
+}
+
+.conteudo-inicio h2 {
+    font-size: clamp(45px, 6vw, 75px);
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.conteudo-inicio h3 {
+    color: #f5b51b;
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(25px, 4vw, 40px);
+    font-weight: normal;
+}
+
+.frase {
+    font-size: 20px;
+    margin: 20px 0;
+}
+
+.nota {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.nota span {
+    color: #f5b51b;
+    font-size: 35px;
+}
+
+.nota strong {
+    font-size: 30px;
+}
+
+.nota p {
+    font-size: 14px;
+}
+
+.servicos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 25px 0;
+}
+
+.servicos span {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.botao-principal {
+    display: inline-block;
+    background: #f5b51b;
+    color: #061f3b;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 16px 25px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.botao-principal:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
+
+/* SOBRE */
+
+.sobre {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 7%;
+}
+
+.imagem-sobre {
+    flex: 1;
+}
+
+.imagem-sobre img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px #0003;
+}
+
+.texto-sobre {
+    flex: 1;
+}
+
+.texto-sobre h2 {
+    font-family: 'Pacifico', cursive;
+    font-size: 35px;
+    color: #082d50;
+    margin-bottom: 25px;
+}
+
+.texto-sobre p {
+    line-height: 1.9;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.endereco {
+    margin-top: 25px;
+    font-weight: bold;
+    line-height: 1.7;
+}
+
+
+/* CARDÁPIO */
+
+.cardapio {
+    padding: 80px 7%;
+    background: #eae9e2;
+}
+
+.titulo-secao {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.titulo-secao h2 {
+    font-family: 'Pacifico', cursive;
+    font-size: 38px;
+    color: #082d50;
+}
+
+.titulo-secao p {
+    margin-top: 12px;
+}
+
+.pratos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.prato {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px #0002;
+    transition: 0.3s;
+}
+
+.prato:hover {
+    transform: translateY(-8px);
+}
+
+.prato img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.info-prato {
+    padding: 25px;
+    text-align: center;
+}
+
+.info-prato h3 {
+    color: #082d50;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.info-prato p {
+    color: #555;
+    line-height: 1.6;
+}
+
+
+/* AVALIAÇÕES */
+
+.avaliacoes {
+    padding: 80px 7%;
+    text-align: center;
+}
+
+.avaliacoes h2 {
+    font-family: 'Pacifico', cursive;
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.nota-geral strong {
+    color: #e4a900;
+    font-size: 45px;
+}
+
+.nota-geral p {
+    margin-top: 8px;
+}
+
+.comentarios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.comentario {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #0002;
+}
+
+.comentario span {
+    color: #f0ad00;
+    font-size: 22px;
+}
+
+.comentario p {
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+
+/* CONTATO */
+
+.contato {
+    background: #082d50;
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.contato h2 {
+    color: #f5b51b;
+    font-family: 'Pacifico', cursive;
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.informacoes {
+    margin: 30px 0;
+    line-height: 2.2;
+}
+
+.botoes-contato {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.botao-mapa {
+    display: inline-block;
+    padding: 16px 25px;
+    border: 2px solid #f5b51b;
+    border-radius: 30px;
+    color: #f5b51b;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.botao-mapa:hover {
+    background: #f5b51b;
+    color: #061f3b;
+}
+
+
+/* RODAPÉ */
+
+.rodape {
+    background: #04172d;
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+.logo-rodape h2 {
+    font-size: 25px;
+}
+
+.logo-rodape p {
+    color: #f5b51b;
+    margin: 5px 0 20px;
+}
+
+.rodape > p {
+    font-size: 13px;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+
+    .cabecalho {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .menu {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .sobre {
+        flex-direction: column;
+    }
+
+    .pratos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .comentarios {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .cabecalho {
+        padding: 20px 15px;
+    }
+
+    .logo h1 {
+        font-size: 22px;
+    }
+
+    .menu {
+        gap: 12px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+    .inicio {
+        min-height: 550px;
+        padding: 45px 20px;
+        background-position: center;
+    }
+
+    .servicos {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .sobre {
+        padding: 50px 20px;
+        gap: 25px;
+    }
+
+    .imagem-sobre img {
+        height: 250px;
+    }
+
+    .cardapio {
+        padding: 55px 20px;
+    }
+
+    .pratos {
+        grid-template-columns: 1fr;
+    }
+
+    .titulo-secao h2 {
+        font-size: 30px;
+    }
+
+    .avaliacoes {
+        padding: 55px 20px;
+    }
+
+    .contato h2 {
+        font-size: 32px;
+    }
+
+}
